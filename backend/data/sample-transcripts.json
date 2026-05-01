@@ -1,0 +1,20 @@
+[
+  {
+    "id": "karthik-narayanan",
+    "name": "Karthik Narayanan",
+    "expectedScoreRange": "6-7",
+    "transcript": "Supervisor: Karthik is sincere and always on the floor. He attends the morning production meetings without fail and follows up with departments when delays happen. He created a production tracking sheet that helped us see daily output more clearly. He also coordinated quality complaint discussions between production and QA, especially when repeat complaints came from the drum brake line. During one cycle-time study, he found that material movement was causing delays and helped save about 10 minutes per batch. He does not push back much, so I usually have to tell him what to prioritize next. Overall he is reliable and helpful."
+  },
+  {
+    "id": "meena-krishnamurthy",
+    "name": "Meena Krishnamurthy",
+    "expectedScoreRange": "7-8",
+    "transcript": "Supervisor: Meena spends too much time on her laptop, and sometimes I feel she should be more present on the floor. But I have to admit her work has helped us. She made an order tracker that showed pending dispatches by customer and due date. Her rejection analysis showed Line 3 had 14% rejection against the plant average of 6%, which forced the team to investigate that line separately. She drafted a cutting SOP, though it has not been adopted by operators yet. Her dispatch risk alert helped us save the Decathlon shipment because we caught the packing delay early. She asks uncomfortable questions and sometimes challenges our assumptions."
+  },
+  {
+    "id": "anil-menon",
+    "name": "Anil Menon",
+    "expectedScoreRange": "5-6",
+    "transcript": "Supervisor: Anil is my right hand. He handles customer complaints, runs the daily review meetings, tracks distributor calls, and even helped during a 3 AM cold chain incident. Honestly, I depend on him for many things now. He does some of the production manager's planning also, especially when the manager is busy. He is always available and never says no. The team likes him because he gets things done. I cannot point to a specific system he built, but operations are smoother when he is around. If he leaves, I will need someone equally committed to take over these tasks."
+  }
+]

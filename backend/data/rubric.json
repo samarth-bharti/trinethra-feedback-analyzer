@@ -1,0 +1,62 @@
+[
+  {
+    "score": 1,
+    "label": "Not Interested",
+    "band": "Disengagement",
+    "description": "No effort, disengaged"
+  },
+  {
+    "score": 2,
+    "label": "Lacks Discipline",
+    "band": "Discipline Gap",
+    "description": "Works only when instructed"
+  },
+  {
+    "score": 3,
+    "label": "Motivated but Directionless",
+    "band": "Unfocused Effort",
+    "description": "Enthusiastic but unfocused"
+  },
+  {
+    "score": 4,
+    "label": "Careless and Inconsistent",
+    "band": "Inconsistent Delivery",
+    "description": "Output exists but quality varies"
+  },
+  {
+    "score": 5,
+    "label": "Consistent Performer",
+    "band": "Execution",
+    "description": "Reliable task execution, does what is asked"
+  },
+  {
+    "score": 6,
+    "label": "Reliable and Productive",
+    "band": "Productivity",
+    "description": "High trust, tasks completed without follow-up"
+  },
+  {
+    "score": 7,
+    "label": "Problem Identifier",
+    "band": "Initiative",
+    "description": "Identifies problems beyond assigned tasks"
+  },
+  {
+    "score": 8,
+    "label": "Problem Solver",
+    "band": "Problem Solving",
+    "description": "Identifies and fixes problems using tools/processes"
+  },
+  {
+    "score": 9,
+    "label": "Innovative and Experimental",
+    "band": "Innovation",
+    "description": "Builds new tools/MVPs, tests approaches"
+  },
+  {
+    "score": 10,
+    "label": "Exceptional Performer",
+    "band": "Excellence",
+    "description": "Flawless, replicable systems, others learn from work"
+  }
+]
